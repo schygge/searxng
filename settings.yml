@@ -1,6 +1,5 @@
 use_default_settings: true
 server:
-  secret_key: "cac8e5335597a62f66bb9c0f5a0ce2984a945f7881266fa8"
   limiter: false
   public_instance: false
 search:
